@@ -2,7 +2,7 @@ This page describes the structure used by *da-admin* to store resources in R2.
 
 ### `my-org/full/path/to/resource/mypage.html`
 
-Contains the latest version of `mypage` in HTML. Also provides the following metadata in the `x-daamin-md` header:
+Contains the latest version of `mypage` in semantic HTML. Also provides the following metadata in the `x-daamin-md` header:
 
 | Key | Value | 
 | --- | --- | 
