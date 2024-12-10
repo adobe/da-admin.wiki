@@ -23,7 +23,10 @@ Example:
 Conventions:
 * /products/* -> Matches all decedents without self.
 * /file -> Matches the File (.html)
-* /products/ -> matches just the products folder
+* /folder -> Matches the folder itself. 
+* ~~/products/ -> matches just the products folder~~
+So .html file and folder paths are specified the same way and apply depending on whether what we find is a file or a folder.
+
 
 Permission Evaluation
 The way that the rules are evaluated is:
