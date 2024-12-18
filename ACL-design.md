@@ -22,6 +22,7 @@ Example:
 
 Conventions:
 * /products/* -> Matches all decedents without self.
+* /products/+* -> Matches all decedents plus self.
 * /file -> Matches the File (.html)
 * /folder -> Matches the folder itself. 
 * ~~/products/ -> matches just the products folder~~
