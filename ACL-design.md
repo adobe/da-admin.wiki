@@ -24,7 +24,7 @@ Conventions:
 * /products/* -> Matches all decedents without self.
 * /products/+* -> Matches all decedents plus self.
 * /file -> Matches the File (.html)
-* /folder -> Matches the folder itself. 
+* /folder/ -> Matches the folder itself. 
 * ~~/products/ -> matches just the products folder~~
 So .html file and folder paths are specified the same way and apply depending on whether what we find is a file or a folder.
 
